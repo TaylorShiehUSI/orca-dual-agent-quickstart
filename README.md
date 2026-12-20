@@ -1,7 +1,7 @@
 # AI Factory Series 01｜Orca Dual-Agent Quickstart (Windows)
 
 > **📚 AI Factory 開源系列導覽**  
-> [Series 00｜多鏡頭腦力激盪](https://github.com/TaylorShiehUSI/ai-factory-multi-lens-brainstorm) → **📍 本篇：Series 01｜5 分鐘雙 Agent 起手式** → [Series 02｜軟體開發閉環手冊](https://github.com/TaylorShiehUSI/dual-ai-worktree-loop-playbook) → [Series 03｜LINE + GAS + Muse 生活實戰](https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr) → [Core｜總架構與治理藍圖](https://github.com/TaylorShiehUSI/local-ai-factory)  
+> [Series 00｜多鏡頭腦力激盪](https://github.com/TaylorShiehUSI/ai-factory-multi-lens-brainstorm) → **📍 本篇：Series 01｜5 分鐘雙 Agent 起手式** → [Series 02｜軟體開發閉環手冊](https://github.com/TaylorShiehUSI/dual-ai-worktree-loop-playbook) → [Series 03｜LINE + GAS + Muse 生活實戰](https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr) → [Series 04｜本機唯讀複核工具](https://github.com/TaylorShiehUSI/ai-factory-local-reviewer) → [Core｜總架構與治理藍圖](https://github.com/TaylorShiehUSI/local-ai-factory)  
 > **目前位置**：`Series 01`（5 分鐘動手練習包：附 `calc.py` 沙盒跑通首次雙 Agent 協作）｜**建議下一步**：[Series 02｜軟體開發閉環手冊](https://github.com/TaylorShiehUSI/dual-ai-worktree-loop-playbook)
 
 > 在 Windows 上使用開源桌面工具 **[Orca (`stablyai/orca`)](https://github.com/stablyai/orca)**，透過 **Git Worktree** 並排運行 **`agy`（Antigravity CLI，Maker 實作者）** 與 **`codex -s read-only`（Codex CLI，Checker / Reviewer 唯讀品管）** 的 5–10 分鐘實戰練習包。
