@@ -1,6 +1,10 @@
-# Orca Dual-Agent Quickstart (Windows)
+# AI Factory Series 01｜Orca Dual-Agent Quickstart (Windows)
 
-> 在 Windows 上使用開源桌面工具 **[Orca (`stablyai/orca`)](https://github.com/stablyai/orca)**，透過 **Git Worktree** 並排運行 **`agy`（Antigravity CLI，負責寫程式）** 與 **`codex -s read-only`（Codex CLI，負責唯讀審查）** 的 10 分鐘實戰練習包。
+> **📚 AI Factory 開源系列導覽**  
+> [Series 00｜多鏡頭腦力激盪](https://github.com/TaylorShiehUSI/ai-factory-multi-lens-brainstorm) → **📍 本篇：Series 01｜5 分鐘雙 Agent 起手式** → [Series 02｜軟體開發閉環手冊](https://github.com/TaylorShiehUSI/dual-ai-worktree-loop-playbook) → [Series 03｜LINE + GAS + Muse 生活實戰](https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr) → [Core｜總架構與治理藍圖](https://github.com/TaylorShiehUSI/local-ai-factory)  
+> **目前位置**：`Series 01`（5 分鐘動手練習包：附 `calc.py` 沙盒跑通首次雙 Agent 協作）｜**建議下一步**：[Series 02｜軟體開發閉環手冊](https://github.com/TaylorShiehUSI/dual-ai-worktree-loop-playbook)
+
+> 在 Windows 上使用開源桌面工具 **[Orca (`stablyai/orca`)](https://github.com/stablyai/orca)**，透過 **Git Worktree** 並排運行 **`agy`（Antigravity CLI，Maker 實作者）** 與 **`codex -s read-only`（Codex CLI，Checker / Reviewer 唯讀品管）** 的 5–10 分鐘實戰練習包。
 
 ![Orca Dual-Agent Git Worktree Workflow](docs/workflow-diagram.jpg)
 
@@ -12,10 +16,10 @@
 透過 **Orca + Git Worktree**，每個 Agent 都有自己獨立的資料夾與分支，做到：
 
 - **`main` 永遠保持乾淨**：所有改動都在獨立 Worktree 分支進行。
-- **Maker × Checker 職責分離**：
-  - **Worktree A（寫）**：用 **`agy`** 實作功能與測試。
-  - **Worktree B（看）**：用 **`codex -s read-only`** 唯讀審查，確保不誤改任何檔案。
-- **視覺化審查閉環**：在 Orca 右側面板直接看紅綠 Diff、逐行評論、一鍵暫存與 Commit，最後 Push 開 PR 並一鍵清理 Worktree。
+- **Maker × Checker（Reviewer）職責分離**：
+  - **Worktree A（Maker・寫）**：用 **`agy`** 實作功能與測試。
+  - **Worktree B（Checker / Reviewer・看）**：用 **`codex -s read-only`** 唯讀審查，確保不誤改任何檔案。
+- **視覺化審查閉環（Human Gatekeeper / Human PM 把關）**：在 Orca 右側面板直接看紅綠 Diff、逐行評論、一鍵暫存與 Commit，最後由人類親自 Push 開 PR 並一鍵清理 Worktree。
 
 ---
 
